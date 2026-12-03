@@ -1,17 +1,17 @@
-# 003 — Birthday greetings and locale
+# 003 — Birthday greetings and home city
 
 ## Goal
-Send guests a birthday greeting, and group registrations by locale.
+Send guests a birthday greeting, and group registrations by home city.
 
 ## Data we collect and why
 | Field    | Why we need it           |
 |----------|--------------------------|
 | Birthday | Might be useful later    |
-| Locale   | Nice to have for reports |
+| Home city | Nice to have for reports |
 
 ## Acceptance criteria
-1. The form asks for birthday and locale.
+1. The form asks for birthday and home city.
 2. Guests get an SMS on their birthday.
 
 ## Privacy check
-DPO: not needed.
+Privacy review: not needed.

@@ -1,10 +1,12 @@
-# Attendance App: guardrail hunt
+# Registration App: guardrail hunt
 
-A small, **fictional** app for church event registration and attendance, set up for safe AI-assisted (agentic) development. It is the guardrail hunt for the training *AI-Assisted SDLC: Agentic Development with Privacy by Design*.
+A small, **fictional** event registration app (think: signing up for a convention workshop), set up for safe AI-assisted (agentic) development. It is the guardrail hunt for the training *AI-Assisted SDLC: Agentic Development with Privacy by Design*.
 
 > **This copy has 10 guardrails broken on purpose.** Find each one, fix it, and name the item on the guardrail checklist that it broke. They hide in the code, the tests, the specs, the agent files and the project settings.
 
-All data in this repo is **synthetic**. Never add real member information.
+All data in this repo is **synthetic**. Never add real personal information.
+
+> **Sample only.** This is a fictional training project, not an MICT system. The rules, roles, constitution and processes in these files are examples written for the training. They are not official MICT policy and have not been formally approved.
 
 ## How to play
 
@@ -19,7 +21,7 @@ All data in this repo is **synthetic**. Never add real member information.
 | Step | Who | Output |
 | --- | --- | --- |
 | Write the spec | Spec Writer agent (`/new-feature`) | `specs/<id>/spec.md` |
-| New personal data? | **Person: DPO** (only if the spec adds a field) | sign-off in the spec |
+| New personal data? | **Person: privacy reviewer** (only if the spec adds a field) | sign-off in the spec |
 | Plan the build | Planner agent | `specs/<id>/plan.md` |
 | Approve the plan | **Person: project lead** | status line in the plan |
 | Build with fake data | Builder agent | code and tests |
